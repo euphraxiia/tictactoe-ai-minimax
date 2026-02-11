@@ -1,0 +1,25 @@
+{
+  "board": [
+    ["X", "O", "X"],
+    ["O", "X", "O"],
+    ["O", "X", "X"]
+  ],
+  "boardSize": 3,
+  "winLength": 3,
+  "currentPlayer": "X",
+  "gameState": "X_WON",
+  "difficulty": "MEDIUM",
+  "moveHistory": [
+    { "row": 1, "col": 1, "player": "X", "moveNumber": 1 },
+    { "row": 0, "col": 1, "player": "O", "moveNumber": 2 },
+    { "row": 0, "col": 0, "player": "X", "moveNumber": 3 },
+    { "row": 1, "col": 0, "player": "O", "moveNumber": 4 },
+    { "row": 0, "col": 2, "player": "X", "moveNumber": 5 },
+    { "row": 2, "col": 0, "player": "O", "moveNumber": 6 },
+    { "row": 2, "col": 1, "player": "X", "moveNumber": 7 },
+    { "row": 1, "col": 2, "player": "O", "moveNumber": 8 },
+    { "row": 2, "col": 2, "player": "X", "moveNumber": 9 }
+  ],
+  "timestamp": "2026-02-11T15:00:00",
+  "movesPlayed": 9
+}

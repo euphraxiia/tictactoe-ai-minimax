@@ -1,0 +1,20 @@
+{
+  "board": [
+    ["X", "O", ""],
+    ["", "X", ""],
+    ["", "", "O"]
+  ],
+  "boardSize": 3,
+  "winLength": 3,
+  "currentPlayer": "X",
+  "gameState": "IN_PROGRESS",
+  "difficulty": "HARD",
+  "moveHistory": [
+    { "row": 0, "col": 0, "player": "X", "moveNumber": 1 },
+    { "row": 0, "col": 1, "player": "O", "moveNumber": 2 },
+    { "row": 1, "col": 1, "player": "X", "moveNumber": 3 },
+    { "row": 2, "col": 2, "player": "O", "moveNumber": 4 }
+  ],
+  "timestamp": "2026-02-11T14:30:00",
+  "movesPlayed": 4
+}
